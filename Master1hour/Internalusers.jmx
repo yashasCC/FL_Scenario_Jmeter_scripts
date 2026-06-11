@@ -1,0 +1,2988 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jmeterTestPlan version="1.2" properties="5.0" jmeter="5.5">
+  <hashTree>
+    <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="Test Plan" enabled="true">
+      <stringProp name="TestPlan.comments"></stringProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.tearDown_on_shutdown">true</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
+      <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+        <collectionProp name="Arguments.arguments"/>
+      </elementProp>
+      <stringProp name="TestPlan.user_define_classpath"></stringProp>
+    </TestPlan>
+    <hashTree>
+      <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP Cookie Manager" enabled="true">
+        <collectionProp name="CookieManager.cookies"/>
+        <boolProp name="CookieManager.clearEachIteration">false</boolProp>
+        <boolProp name="CookieManager.controlledByThreadGroup">false</boolProp>
+      </CookieManager>
+      <hashTree/>
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+        <collectionProp name="Arguments.arguments">
+          <elementProp name="host" elementType="Argument">
+            <stringProp name="Argument.name">host</stringProp>
+            <stringProp name="Argument.value">www.example.com</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="scheme" elementType="Argument">
+            <stringProp name="Argument.name">scheme</stringProp>
+            <stringProp name="Argument.value">https</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="P_UserId" elementType="Argument">
+            <stringProp name="Argument.name">P_UserId</stringProp>
+            <stringProp name="Argument.value">internal.user.dyp+cd@gmail.com</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="P_Password" elementType="Argument">
+            <stringProp name="Argument.name">P_Password</stringProp>
+            <stringProp name="Argument.value">Internaluser1!</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="Url" elementType="Argument">
+            <stringProp name="Argument.name">Url</stringProp>
+            <stringProp name="Argument.value">flpt.hhstechgroup.com</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="P_RequestID" elementType="Argument">
+            <stringProp name="Argument.name">P_RequestID</stringProp>
+            <stringProp name="Argument.value">8466</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="BasePath" elementType="Argument">
+            <stringProp name="Argument.name">BasePath</stringProp>
+            <stringProp name="Argument.value">${__BeanShell(import org.apache.jmeter.services.FileServer; FileServer.getFileServer().getBaseDir();)}${__BeanShell(File.separator,)}</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="FilePath" elementType="Argument">
+            <stringProp name="Argument.name">FilePath</stringProp>
+            <stringProp name="Argument.value"></stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="P_RequestId" elementType="Argument">
+            <stringProp name="Argument.name">P_RequestId</stringProp>
+            <stringProp name="Argument.value">11637</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="P_TypeSearch" elementType="Argument">
+            <stringProp name="Argument.name">P_TypeSearch</stringProp>
+            <stringProp name="Argument.value">Affiliation</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+        </collectionProp>
+      </Arguments>
+      <hashTree/>
+      <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP Request Defaults" enabled="true">
+        <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+          <collectionProp name="Arguments.arguments"/>
+        </elementProp>
+        <stringProp name="HTTPSampler.domain"></stringProp>
+        <stringProp name="HTTPSampler.port"></stringProp>
+        <stringProp name="HTTPSampler.protocol">https</stringProp>
+        <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+        <stringProp name="HTTPSampler.path"></stringProp>
+        <stringProp name="HTTPSampler.concurrentPool">6</stringProp>
+        <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+        <stringProp name="HTTPSampler.response_timeout"></stringProp>
+      </ConfigTestElement>
+      <hashTree/>
+      <SetupThreadGroup guiclass="SetupThreadGroupGui" testclass="SetupThreadGroup" testname="setUp Thread Group" enabled="true">
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <stringProp name="LoopController.loops">10</stringProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">5</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">1</stringProp>
+        <boolProp name="ThreadGroup.scheduler">false</boolProp>
+        <stringProp name="ThreadGroup.duration"></stringProp>
+        <stringProp name="ThreadGroup.delay"></stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+      </SetupThreadGroup>
+      <hashTree>
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="Token Fetch" enabled="true">
+          <boolProp name="TransactionController.includeTimers">false</boolProp>
+          <boolProp name="TransactionController.parent">true</boolProp>
+        </TransactionController>
+        <hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname=" /chat/api/v1/login" enabled="false">
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">{&quot;email&quot;:&quot;${P_UserId}&quot;,&quot;password&quot;:&quot;${P_Password}&quot;}</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+            <stringProp name="HTTPSampler.domain">${Url}</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol"></stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
+            <stringProp name="HTTPSampler.path">/chat/api/v1/login</stringProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+            <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+            <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+            <stringProp name="HTTPSampler.response_timeout"></stringProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">cors</stringProp>
+                </elementProp>
+                <elementProp name="Referer" elementType="Header">
+                  <stringProp name="Header.name">Referer</stringProp>
+                  <stringProp name="Header.value">${scheme}://${Url}/landing</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">same-origin</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.9</stringProp>
+                </elementProp>
+                <elementProp name="X-Frame-Options" elementType="Header">
+                  <stringProp name="Header.name">X-Frame-Options</stringProp>
+                  <stringProp name="Header.value">SAMEORIGIN</stringProp>
+                </elementProp>
+                <elementProp name="Origin" elementType="Header">
+                  <stringProp name="Header.name">Origin</stringProp>
+                  <stringProp name="Header.value">${scheme}://${Url}</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">application/json, text/plain, */*</stringProp>
+                </elementProp>
+                <elementProp name="sec-ch-ua" elementType="Header">
+                  <stringProp name="Header.name">sec-ch-ua</stringProp>
+                  <stringProp name="Header.value">&quot;Not)A;Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;138&quot;, &quot;Google Chrome&quot;;v=&quot;138&quot;</stringProp>
+                </elementProp>
+                <elementProp name="sec-ch-ua-mobile" elementType="Header">
+                  <stringProp name="Header.name">sec-ch-ua-mobile</stringProp>
+                  <stringProp name="Header.value">?0</stringProp>
+                </elementProp>
+                <elementProp name="sec-ch-ua-platform" elementType="Header">
+                  <stringProp name="Header.name">sec-ch-ua-platform</stringProp>
+                  <stringProp name="Header.value">&quot;Windows&quot;</stringProp>
+                </elementProp>
+                <elementProp name="Content-Type" elementType="Header">
+                  <stringProp name="Header.name">Content-Type</stringProp>
+                  <stringProp name="Header.value">application/json</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname=" /api/providermgmt/authenticate/login" enabled="true">
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">{&quot;email&quot;:&quot;${P_UserId}&quot;,&quot;password&quot;:&quot;${P_Password}&quot;,&quot;pemUser&quot;:false}</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+            <stringProp name="HTTPSampler.domain">${Url}</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol"></stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
+            <stringProp name="HTTPSampler.path">/api/providermgmt/authenticate/login</stringProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+            <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+            <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+            <stringProp name="HTTPSampler.response_timeout"></stringProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">cors</stringProp>
+                </elementProp>
+                <elementProp name="Referer" elementType="Header">
+                  <stringProp name="Header.name">Referer</stringProp>
+                  <stringProp name="Header.value">${scheme}://${Url}/landing</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">same-origin</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.9</stringProp>
+                </elementProp>
+                <elementProp name="X-Frame-Options" elementType="Header">
+                  <stringProp name="Header.name">X-Frame-Options</stringProp>
+                  <stringProp name="Header.value">SAMEORIGIN</stringProp>
+                </elementProp>
+                <elementProp name="Origin" elementType="Header">
+                  <stringProp name="Header.name">Origin</stringProp>
+                  <stringProp name="Header.value">${scheme}://${Url}</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">application/json, text/plain, */*</stringProp>
+                </elementProp>
+                <elementProp name="sec-ch-ua" elementType="Header">
+                  <stringProp name="Header.name">sec-ch-ua</stringProp>
+                  <stringProp name="Header.value">&quot;Not)A;Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;138&quot;, &quot;Google Chrome&quot;;v=&quot;138&quot;</stringProp>
+                </elementProp>
+                <elementProp name="sec-ch-ua-mobile" elementType="Header">
+                  <stringProp name="Header.name">sec-ch-ua-mobile</stringProp>
+                  <stringProp name="Header.value">?0</stringProp>
+                </elementProp>
+                <elementProp name="sec-ch-ua-platform" elementType="Header">
+                  <stringProp name="Header.name">sec-ch-ua-platform</stringProp>
+                  <stringProp name="Header.value">&quot;Windows&quot;</stringProp>
+                </elementProp>
+                <elementProp name="Content-Type" elementType="Header">
+                  <stringProp name="Header.name">Content-Type</stringProp>
+                  <stringProp name="Header.value">application/json</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="C_Username" enabled="true">
+              <stringProp name="RegexExtractor.useHeaders">false</stringProp>
+              <stringProp name="RegexExtractor.refname">C_Username</stringProp>
+              <stringProp name="RegexExtractor.regex">&quot;firstName&quot;:&quot;(.*?)&quot;,</stringProp>
+              <stringProp name="RegexExtractor.template">$1$</stringProp>
+              <stringProp name="RegexExtractor.default">Null</stringProp>
+              <stringProp name="RegexExtractor.match_number">1</stringProp>
+            </RegexExtractor>
+            <hashTree/>
+            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="C_DYPName" enabled="true">
+              <stringProp name="RegexExtractor.useHeaders">false</stringProp>
+              <stringProp name="RegexExtractor.refname">C_DYPName</stringProp>
+              <stringProp name="RegexExtractor.regex">&quot;firstName&quot;:&quot;(.*?)&quot;,&quot;lastName&quot;:&quot;(.*?)&quot;,</stringProp>
+              <stringProp name="RegexExtractor.template">$1$$2$</stringProp>
+              <stringProp name="RegexExtractor.default">NULL</stringProp>
+              <stringProp name="RegexExtractor.match_number">1</stringProp>
+            </RegexExtractor>
+            <hashTree/>
+            <RegexExtractor guiclass="RegexExtractorGui" testclass="RegexExtractor" testname="C_cookie" enabled="true">
+              <stringProp name="RegexExtractor.useHeaders">true</stringProp>
+              <stringProp name="RegexExtractor.refname">C_cookie</stringProp>
+              <stringProp name="RegexExtractor.regex">Set-Cookie: (.*?);</stringProp>
+              <stringProp name="RegexExtractor.template">$1$</stringProp>
+              <stringProp name="RegexExtractor.default">NULL</stringProp>
+              <stringProp name="RegexExtractor.match_number">1</stringProp>
+            </RegexExtractor>
+            <hashTree/>
+            <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="JSR223 PostProcessor" enabled="true">
+              <stringProp name="scriptLanguage">groovy</stringProp>
+              <stringProp name="parameters"></stringProp>
+              <stringProp name="filename"></stringProp>
+              <stringProp name="cacheKey">true</stringProp>
+              <stringProp name="script">//log.info(&quot;Counter is=&quot;+vars.get(&quot;P_Counter&quot;));
+//String token_var=&quot;Token_&quot;+vars.get(&quot;P_Counter&quot;);
+//props.put(token_var,vars.get(&quot;C_cookie&quot;));
+
+//log.info(&quot;ggggggggggggggggggggg&quot;+&quot;Token=&quot;+props.get(&quot;Token_&quot;+vars.get(&quot;P_Counter&quot;)));
+
+
+//log.info(&quot;Token= &quot;+vars.get(&quot;Token_&quot;+vars.get(&quot;P_Counter&quot;)));
+
+Cookie_csv=&quot;Cookie_File1.csv&quot;;
+
+FileWriter fw=new FileWriter(vars.get(&quot;BasePath&quot;)+Cookie_csv,true);
+BufferedWriter bw=new BufferedWriter(fw);
+bw.write(vars.get(&quot;C_cookie&quot;));
+bw.write(&quot;\n&quot;);
+
+	
+
+</stringProp>
+            </JSR223PostProcessor>
+            <hashTree/>
+            <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="Response Assertion" enabled="true">
+              <collectionProp name="Asserion.test_strings">
+                <stringProp name="670080152">{&quot;user&quot;:{&quot;firstName&quot;</stringProp>
+              </collectionProp>
+              <stringProp name="Assertion.custom_message"></stringProp>
+              <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+              <boolProp name="Assertion.assume_success">false</boolProp>
+              <intProp name="Assertion.test_type">2</intProp>
+            </ResponseAssertion>
+            <hashTree/>
+            <JSR223PostProcessor guiclass="TestBeanGUI" testclass="JSR223PostProcessor" testname="FileWriting_TimeLogIn" enabled="true">
+              <stringProp name="scriptLanguage">groovy</stringProp>
+              <stringProp name="parameters"></stringProp>
+              <stringProp name="filename"></stringProp>
+              <stringProp name="cacheKey">true</stringProp>
+              <stringProp name="script">import java.text.SimpleDateFormat
+import java.util.Date
+
+
+def DateFormat= new SimpleDateFormat(&quot;HH:mm:ss.SSS&quot;);
+
+def currentTime= DateFormat.format(new Date());
+
+vars.put(&quot;LoginTime&quot;,currentTime);
+
+vars.put(&quot;SessionTimeIn&quot;,System.currentTimeMillis().toString())</stringProp>
+            </JSR223PostProcessor>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname=" /api/providermgmt/users/current" enabled="true">
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" enabled="true">
+              <collectionProp name="Arguments.arguments"/>
+            </elementProp>
+            <stringProp name="HTTPSampler.domain">${Url}</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol"></stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/api/providermgmt/users/current</stringProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+            <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+            <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+            <stringProp name="HTTPSampler.response_timeout"></stringProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">cors</stringProp>
+                </elementProp>
+                <elementProp name="Referer" elementType="Header">
+                  <stringProp name="Header.name">Referer</stringProp>
+                  <stringProp name="Header.value">${scheme}://${Url}/landing</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">same-origin</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.9</stringProp>
+                </elementProp>
+                <elementProp name="X-Frame-Options" elementType="Header">
+                  <stringProp name="Header.name">X-Frame-Options</stringProp>
+                  <stringProp name="Header.value">SAMEORIGIN</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">application/json, text/plain, */*</stringProp>
+                </elementProp>
+                <elementProp name="sec-ch-ua" elementType="Header">
+                  <stringProp name="Header.name">sec-ch-ua</stringProp>
+                  <stringProp name="Header.value">&quot;Not)A;Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;138&quot;, &quot;Google Chrome&quot;;v=&quot;138&quot;</stringProp>
+                </elementProp>
+                <elementProp name="sec-ch-ua-mobile" elementType="Header">
+                  <stringProp name="Header.name">sec-ch-ua-mobile</stringProp>
+                  <stringProp name="Header.value">?0</stringProp>
+                </elementProp>
+                <elementProp name="sec-ch-ua-platform" elementType="Header">
+                  <stringProp name="Header.name">sec-ch-ua-platform</stringProp>
+                  <stringProp name="Header.value">&quot;Windows&quot;</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+        </hashTree>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/api/providermgmt/users/iu" enabled="false">
+          <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">{&quot;email&quot;:&quot;utest5901+internaluser${internalUser}@gmail.com&quot;,&quot;firstName&quot;:&quot;Internaluser&quot;,&quot;lastName&quot;:&quot;${internalUser}&quot;,&quot;privilagedUser&quot;:true,&quot;type&quot;:&quot;IU&quot;,&quot;roles&quot;:[{&quot;id&quot;:&quot;685d1dbb87827a6be9a355fc&quot;,&quot;type&quot;:&quot;PROVIDER_SUPERVISOR&quot;,&quot;name&quot;:&quot;Provider Supervisor&quot;,&quot;refRoleName&quot;:null,&quot;description&quot;:null,&quot;active&quot;:true,&quot;createdDate&quot;:&quot;2025-07-29T06:39:56.088Z&quot;,&quot;updatedDate&quot;:&quot;2025-07-29T06:39:56.088Z&quot;,&quot;modifiedBy&quot;:&quot;System&quot;,&quot;permissions&quot;:{&quot;SYSTEM_PROPERTIES_SITEMAP_PAGETITLE_FAVICON_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_SEARCH_ALL_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_SHOW_ALL_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PROVIDER_DATA&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPLICATION_ALL_SECTIONS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_NEW_CHANGE_STATUS_DOCUMENT_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_SYNC_FAILED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_MESSAGES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_CHANGE_STATUS_DENIED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;DASHBOARD_DISPLAY_COC&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_DOCUMENT_REVIEW_CHANGE_STATUS_DENIED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;MESSAGE_BOX_SEND_MESSAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_CHANGE_STATUS_PARTIALLY_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;FIELD_OFFICE_DISPLAY_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;FIELD_OFFICE_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;NPI_CROSSWALK_TABLE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_CHANGE_STATUS_NEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_SEARCH_ASSIGNED_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;DATA_CHANGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_SCREENING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;CHAT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_NOTES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_OWNERSHIP&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;GENERAL_FTI&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;BUILDER_DISPLAY_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_SCREENING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_DOCUMENT_REVIEW_CHANGE_STATUS_NEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;BUILDER_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;APPEAL_PENDING_REVIEW_APPROVE_DENY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;DASHBOARD_DISPLAY_CHARTS_OF_ALL_USERS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;AUTHORIZATION_CHANGE_ASSIGNEE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ELIGIBILITY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_DOCUMENT_REVIEW_CHANGE_STATUS_NEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_ASSIGNEE_TO_ME&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_CHANGE_STATUS_SYNC_FAILED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_CHANGE_STATUS_PENDING_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;RAI_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;CLAIMS_DETAILS_DOCUMENT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_PENDING_REVIEW_CREATE_SITE_VISIT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;READY_FOR_SCREENING_UNDER_SCREENING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_ADD_FILE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_SEARCH_ALL_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_APPROVALS_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_CHANGE_STATUS_PENDING_SYNCH_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;AUTHORIZATION_CHANGE_STATUS_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PAYMENTS_RA_DOCUMENT_PRINT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_CHANGE_ASSIGNEE_TO_ANY_USER&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;LICENSURE_DISPLAY_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_READY_FOR_SCREENING_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;P1099_DETAILS_DOCUMENT_PRINT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;DUPLICITY_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_FILES_AND_DOCUMENTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ADDENDUM&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;DASHBOARD_DISPLAY_CHARTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;REPORTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_FUTURE_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_BUILDING_SITE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;RTR_DISPLAY_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SITE_VISIT_FILES_AND_DOCUMENTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_SEARCH_ALL_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_CHANGE_STATUS_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_RULE_EDITOR_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_AUTOASSIGN_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS_TO_REQUESTED_ADDITIONAL_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_CHANGE_STATUS_PENDING_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_MONITORING_VIEW_DOWNLOAD&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_TIMELINE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;AUTHORIZATION_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_PENDING_REVIEW_CREATE_SITE_VISIT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_PENDING_REVIEW_APPROVE_DENY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_FILES_AND_DOCUMENTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;AUTHORIZATION_CHANGE_ASSIGNEE_TO_ANY_USER&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_ENABLE_RETROACTIVATE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_USERDEACTIVATION_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_NEW_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;DASHBOARD_DISPLAY_SITE_VISIT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_SEARCH&quot;:{&quot;read&quot;:false,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;DASHBOARD_DISPLAY_ALL_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_CHANGE_STATUS_UNDER_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;REPORTS_DISPLAY_LETTER_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_REVALIDATION_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_APPLICATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_EDIT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPLICATION_SIGN&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;DASHBOARD&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS_TO_REQUESTED_ADDITIONAL_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SITE_VISIT_CHANGE_STATUS_DENIED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_DOCUMENT_REVIEW_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_PAYMENTSANDFEES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPLICATION_PAYMENT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_SCREENING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_INDICATORS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PROVIDER_CLEARING_HOUSE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;APPEAL_DOCUMENT_REVIEW_CHANGE_STATUS_NEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_SITE_VISITS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS_TO_CLEARING_HOUSE_CHECK_COMPLETED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;APPEAL_SCREENING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_EXTERNALIZATION_AUDIT_EVENT_NAMES_TAGS_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PROVIDER_DISPLAY_CLAIMS_SUMMARY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_AVAILABILITY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;APPEAL_DOCUMENT_REVIEW_CHANGE_STATUS_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_NEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_SYNCH_FAILED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_REVIEW_APPROVE_DENY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_DOCUMENT_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_PENDING_REVIEW_APPROVE_DENY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_FILES_AND_DOCUMENTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_PENDING_CVO_COMMITTEE_REVIEW_APPROVE_DENIED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_ADD_REQUEST&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_CHANGE_STATUS_NEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_SEARCH&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_INDICATORS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;VOTING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_FILES_AND_DOCUMENTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_MESSAGES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_SECURITYPOLICY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;P1099_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_ENROLLMENT_TYPE_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;APPLICATION_SUBMIT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_SECONDARY_SERVICE_LOCATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_ASSIGNEE_TO_ANY_USER&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_CHANGE_STATUS_DENIED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_APPLICATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_AUTOASSIGN&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_READY_FOR_SCREENING_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_SEARCH&quot;:{&quot;read&quot;:false,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PAYMENTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_DOCUMENT_REVIEW_REQUESTED_ADDITIONAL_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_PENDING_CVO_COMMITTEE_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;MESSAGE_BOX_ARCHIVE_MESSAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_AFFILIATION_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_REPORTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_EXTERNALIZATION_TAXONOMY_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_DOCUMENT_REVIEW_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUDIT_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_DENIED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_PENDING_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_PENDING_AGENCY_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_READY_FOR_SCREENING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_CHANGE_STATUS_PENDING_HEARING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_CHANGE_STATUS_CANCELED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_CHANGE_STATUS_PENDING_APPROVAL&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_CHANGE_ASSIGNEE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PAYMENTS_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_REQUEST&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_ROLES_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:false},&quot;ENROLLMENT_SEARCH_ASSIGNED_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_RULES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_VIEW_AND_EDIT_INDICATOR&quot;:{&quot;read&quot;:false,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_DISPLAY_PAYMENTS_SUMMARY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_SHOW_ASSIGNED_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_DOCUMENT_REVIEW_DENIED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_DOCUMENT_REVIEW_DOCUMENT_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;CSDN&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_CHANGE_STATUS_PENDING_SYNCH_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_CHANGE_ASSIGNEE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_CHANGE_STATUS_UNDER_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_CHANGE_STATUS_UNDER_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_EXTERNALIZATION_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;EDI&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_SECURITYPOLICY_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_NEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_AUTOARCHIVE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_MESSAGES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_CHANGE_STATUS_NEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_CHANGE_STATUS_PENDING_APPROVAL&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_ENABLE_SUSPEND&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_AFFILIATIONS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_CHANGE_ASSIGNEE_TO_ANY_USER&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;GENERAL&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_PENDING_W9_PROCESSING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_CHANGE_STATUS_SYNCH_FAILED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_NOTES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUDIT_SEARCH&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_ENABLE_TERMINATE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_DOCUMENT_REVIEW_NEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;DASHBOARD_DISPLAY_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PROVIDER_SECONDARY_SERVICE_LOCATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;GENERAL_PII&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_DOCUMENT_REVIEW_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;MCO&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_CHANGE_STATUS_PENDING_SYNCH_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PAYMENTS_RA_DOCUMENT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_SCREENING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;DASHBOARD_DISPLAY_ONLY_REQUEST_ASSIGNED_TO_ME&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_CHANGE_STATUS_UNDER_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_SCREENING_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ALTERNATE_IDENTIFIER&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_USERS_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_SITEVISIT_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_CHANGE_STATUS_CANCELED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_DISPLAY_SUMMARY_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_CHANGE_STATUS_PENDING_SYNC_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;IS_SCREENING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;CLAIMS_MESSAGES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_DISPLAY_COC_SUMMARY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_SCREENING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_APPLICATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_MAILING_ADDRESS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_SPECIALITY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_CHANGE_ASSIGNEE_TO_ME&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;DASHBOARD_DISPLAY_AFFILIATIONS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SITE_VISIT_PENDING_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_USERPROFILE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS_TO_DENIED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_NOTIFICATION_ENGINE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_CHANGE_STATUS_DOCUMENT_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PAYERS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_APPLICATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_NOTES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_USERS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_EXTERNALIZATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_CHANGE_STATUS_UNDER_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;MESSAGE_BOX_SEND_ATTACHMENT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_CHANGE_ASSIGNEE_TO_ME&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_DOCUMENT_REVIEW_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;CHAT_SEND_FILES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_PENDING_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_DOCUMENT_REVIEW_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_SITE_VISITS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_PENDING_REVIEW_VERIFY_FINGERPRINT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_CHANGE_STATUS_TEMPORARY_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_PENDING_SYNC_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_MESSAGES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_PENDING_PROVIDER_PAYMENT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_NOTES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_READY_FOR_SCREENING_UNDER_SCREENING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_CHANGE_STATUS_PARTIALLY_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_DOCUMENT_REVIEW_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;REPORTS_DISPLAY_AD_HOC_REPORTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;RAI_DISPLAY_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_DOCUMENT_REVIEW_CHANGE_ENROLLMENT_TYPE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_DATACHANGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_CANCELED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_AUTOARCHIVE_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;CLAIMS_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_AUTH_PROFILE_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;HELP_CENTER&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;CLAIMS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_DOCUMENT_REVIEW_CHANGE_STATUS_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_HISTORY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_NOTES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_DOCUMENT_REVIEW_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_ENABLE_REACTIVATE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_NOTES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS_TO_CLEARING_HOUSE_CHECK_COMPLETED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PAYMENTS_MESSAGES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;P1099_DETAILS_DOCUMENT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_CUSTOM_SECTION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PROVIDER_EDIT_AFFILIATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS_TO_DENIED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_READY_FOR_SCREENING_DOCUMENT_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_DOCUMENT_REVIEW_CHANGE_STATUS_DENIED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_SEARCH_ALL_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_EXTERNALIZATION_ERROR_MSG_DROPDOWN_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;APPEAL_CHANGE_ASSIGNEE_TO_ME&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_CHANGE_STATUS_PENDING_APPROVAL&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_CHANGE_STATUS_NEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;DASHBOARD_DISPLAY_CHARTS_ONLY_REQUESTS_ASSIGNED_TO_ME&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_BILLING_ADDRESS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;RTR_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_APPROVALS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_PAYMENTSANDFEES_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;DASHBOARD_DISPLAY_APPEALS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CLEARING_HOUSE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;READY_FOR_SCREENING_DOCUMENT_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_EXTERNALIZATION_BROADCAST_MSGS_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_AUTH_PROFILE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_REVALIDATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_SEARCH_ALL_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;REPORTS_DISPLAY_AD_HOC_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;GENERAL_PHI&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_HEARING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;P1099&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;NPI_CROSSWALK&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;DUPLICITY_DISPLAY_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;REPORTS_DISPLAY_CANNED_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_DUPLICITY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUDIT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_DOCUMENT_REVIEW_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_CHANGE_STATUS_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_ENROLLEMENT_TYPE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;TRADING_PARTNER_AGENT_ID&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_ADD_I_COC&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_EXTERNALIZATION_APPLICATION_PENDING_DAYS_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SITE_VISIT_DOCUMENT_REVIEW_CHANGE_STATUS_DENIED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AGREEMENT_SIGN&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;LICENSURE_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_AFFILIATIONS_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_USERPROFILE_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_REPORTS_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_ADD_REQUEST&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;IS_ULTRA_SENSITIVITY&quot;:{&quot;read&quot;:false,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_PENDING_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_ASSIGNEE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_PAYMENT_RESTRICTIONS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_ROLES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_FILES_AND_DOCUMENTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_PENDING_CMS_RESPONSE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;AUTHORIZATION_SEARCH_ASSIGNED_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_EDIT_AFFILIATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_CHANGE_STATUS_PENDING_REVIEW&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;VOTING_DISPLAY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_SITEVISIT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;DASHBOARD_DISPLAY_ENROLLMENT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_PENDING_REVIEW_VERIFY_FINGERPRINT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_SCHEDULE_SITE_VISIT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_CUSTOM_SECTION_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PROVIDER_MONITORING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PROVIDER_ENABLE_INVESTIGATE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SYSTEM_PROPERTIES_NOTIFICATION_ENGINE_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_CHANGE_STATUS_PENDING_APPROVAL&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_USERDEACTIVATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_CHANGE_STATUS_CANCELED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_MESSAGES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:false},&quot;ENROLLMENT_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_EXTERNALIZATION_HOLIDAYS_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;MESSAGE_BOX&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_CHANGE_ASSIGNEE_TO_ANY_USER&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SITE_VISIT_CHANGE_ASSIGNEE_TO_ME&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SITE_VISIT_RESCHEDULE_REQUEST&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SITE_VISIT_CHANGE_ASSIGNEE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PROVIDER_ENROLLMENT_SPAN&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PROVIDER_DEATH_DATE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;ENROLLMENT_CHANGE_STATUS_TERMINATED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_CHANGE_STATUS_PENDING_APPROVAL&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;APPEAL_CHANGE_STATUS_DENIED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;SITE_VISIT_CHANGE_STATUS_SCHEDULE_SITE_VISIT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PROVIDER_AGREEMENT_SIGN&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_MESSAGES&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;COC_CHANGE_STATUS_CANCELED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_CHANGE_STATUS_PENDING_PROVIDER_INFORMATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_DOCUMENT_REVIEW_CHANGE_STATUS_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;PROVIDER_REVALIDATION_SPAN&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;COC_CLEARINGHOUSE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;CLAIMS_DETAILS_DOCUMENT_PRINT&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;AUTHORIZATION_APPLICATION&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SYSTEM_PROPERTIES_DATACHANGE_DETAILS_PAGE&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;AUTHORIZATION_CHANGE_STATUS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;ENROLLMENT_READY_FOR_SCREENING&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PROVIDER_DISPLAY_APPEALS_SUMMARY&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_SEARCH_ASSIGNED_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;APPEAL_SEARCH_ASSIGNED_REQUESTS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;MEMBERS&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:true,&quot;delete&quot;:true},&quot;SITE_VISIT_CHANGE_STATUS_APPROVED&quot;:{&quot;read&quot;:true,&quot;readUpdate&quot;:true,&quot;create&quot;:false,&quot;delete&quot;:false},&quot;PROVIDER_SET_INDICATOR&quot;:{&quot;read&quot;:false,&quot;readUpdate&quot;:false,&quot;create&quot;:false,&quot;delete&quot;:false}},&quot;sections&quot;:{},&quot;portalType&quot;:&quot;IU&quot;,&quot;effectiveStartDate&quot;:&quot;2025-07-29&quot;,&quot;effectiveEndDate&quot;:null,&quot;isDefault&quot;:true}],&quot;company&quot;:&quot;&quot;,&quot;jobTitle&quot;:&quot;&quot;,&quot;department&quot;:&quot;&quot;,&quot;location&quot;:&quot;&quot;,&quot;mobile&quot;:&quot;&quot;,&quot;fax&quot;:&quot;&quot;,&quot;displayName&quot;:&quot;&quot;,&quot;timeZone&quot;:&quot;&quot;,&quot;languages&quot;:[],&quot;phone&quot;:&quot;&quot;,&quot;extension&quot;:&quot;&quot;}</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+          <stringProp name="HTTPSampler.domain">flpt.hhstechgroup.com</stringProp>
+          <stringProp name="HTTPSampler.port"></stringProp>
+          <stringProp name="HTTPSampler.protocol">https</stringProp>
+          <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+          <stringProp name="HTTPSampler.path">/api/providermgmt/users/iu</stringProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+          <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+          <stringProp name="HTTPSampler.implementation">HttpClient4</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+          <stringProp name="HTTPSampler.response_timeout"></stringProp>
+          <stringProp name="TestPlan.comments">Created from cURL on 2025-08-19T17:34:17.382</stringProp>
+        </HTTPSamplerProxy>
+        <hashTree>
+          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP HeaderManager" enabled="true">
+            <collectionProp name="HeaderManager.headers">
+              <elementProp name="Accept" elementType="Header">
+                <stringProp name="Header.name">Accept</stringProp>
+                <stringProp name="Header.value">application/json, text/plain, */*</stringProp>
+              </elementProp>
+              <elementProp name="Accept-Language" elementType="Header">
+                <stringProp name="Header.name">Accept-Language</stringProp>
+                <stringProp name="Header.value">en-US,en;q=0.9</stringProp>
+              </elementProp>
+              <elementProp name="Content-Type" elementType="Header">
+                <stringProp name="Header.name">Content-Type</stringProp>
+                <stringProp name="Header.value">application/json</stringProp>
+              </elementProp>
+              <elementProp name="Origin" elementType="Header">
+                <stringProp name="Header.name">Origin</stringProp>
+                <stringProp name="Header.value">https://flpt.hhstechgroup.com</stringProp>
+              </elementProp>
+              <elementProp name="Referer" elementType="Header">
+                <stringProp name="Header.name">Referer</stringProp>
+                <stringProp name="Header.value">https://flpt.hhstechgroup.com/system/users</stringProp>
+              </elementProp>
+              <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                <stringProp name="Header.value">empty</stringProp>
+              </elementProp>
+              <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                <stringProp name="Header.value">cors</stringProp>
+              </elementProp>
+              <elementProp name="Sec-Fetch-Site" elementType="Header">
+                <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                <stringProp name="Header.value">same-origin</stringProp>
+              </elementProp>
+              <elementProp name="User-Agent" elementType="Header">
+                <stringProp name="Header.name">User-Agent</stringProp>
+                <stringProp name="Header.value">Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0</stringProp>
+              </elementProp>
+              <elementProp name="X-Frame-Options" elementType="Header">
+                <stringProp name="Header.name">X-Frame-Options</stringProp>
+                <stringProp name="Header.value">SAMEORIGIN</stringProp>
+              </elementProp>
+              <elementProp name="sec-ch-ua" elementType="Header">
+                <stringProp name="Header.name">sec-ch-ua</stringProp>
+                <stringProp name="Header.value">&quot;Not;A=Brand&quot;;v=&quot;99&quot;, &quot;Microsoft Edge&quot;;v=&quot;139&quot;, &quot;Chromium&quot;;v=&quot;139&quot;</stringProp>
+              </elementProp>
+              <elementProp name="sec-ch-ua-mobile" elementType="Header">
+                <stringProp name="Header.name">sec-ch-ua-mobile</stringProp>
+                <stringProp name="Header.value">?0</stringProp>
+              </elementProp>
+              <elementProp name="sec-ch-ua-platform" elementType="Header">
+                <stringProp name="Header.name">sec-ch-ua-platform</stringProp>
+                <stringProp name="Header.value">&quot;Windows&quot;</stringProp>
+              </elementProp>
+            </collectionProp>
+            <stringProp name="TestPlan.comments">Created from cURL on 2025-08-19T17:34:17.382</stringProp>
+          </HeaderManager>
+          <hashTree/>
+          <CounterConfig guiclass="CounterConfigGui" testclass="CounterConfig" testname="Counter" enabled="true">
+            <stringProp name="CounterConfig.start">2</stringProp>
+            <stringProp name="CounterConfig.end">50</stringProp>
+            <stringProp name="CounterConfig.incr">1</stringProp>
+            <stringProp name="CounterConfig.name">internalUser</stringProp>
+            <stringProp name="CounterConfig.format"></stringProp>
+            <boolProp name="CounterConfig.per_user">false</boolProp>
+          </CounterConfig>
+          <hashTree/>
+        </hashTree>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/api/providermgmt/users/iu" enabled="true">
+          <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">{&#xd;
+  &quot;email&quot;: &quot;krishnaychaitanya72+internaluser${internalUser}@gmail.com&quot;,&#xd;
+  &quot;firstName&quot;: &quot;Internaluser&quot;,&#xd;
+  &quot;lastName&quot;: &quot;${internalUser}&quot;,&#xd;
+  &quot;privilagedUser&quot;: true,&#xd;
+  &quot;type&quot;: &quot;IU&quot;,&#xd;
+  &quot;roles&quot;: [&#xd;
+    {&#xd;
+      &quot;id&quot;: &quot;685d1dbb87827a6be9a355fc&quot;,&#xd;
+      &quot;type&quot;: &quot;PROVIDER_SUPERVISOR&quot;,&#xd;
+      &quot;name&quot;: &quot;Provider Supervisor&quot;,&#xd;
+      &quot;refRoleName&quot;: null,&#xd;
+      &quot;description&quot;: null,&#xd;
+      &quot;active&quot;: true,&#xd;
+      &quot;createdDate&quot;: &quot;${__time(yyyy-MM-dd,myDate)}T06:39:56.088Z&quot;,&#xd;
+      &quot;updatedDate&quot;: &quot;${__time(yyyy-MM-dd,myDate)}T06:39:56.088Z&quot;,&#xd;
+      &quot;modifiedBy&quot;: &quot;System&quot;,&#xd;
+      &quot;permissions&quot;: {&#xd;
+        &quot;SYSTEM_PROPERTIES_SITEMAP_PAGETITLE_FAVICON_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_SEARCH_ALL_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_SHOW_ALL_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PROVIDER_DATA&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPLICATION_ALL_SECTIONS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_NEW_CHANGE_STATUS_DOCUMENT_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_SYNC_FAILED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_MESSAGES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_CHANGE_STATUS_DENIED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;DASHBOARD_DISPLAY_COC&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_DOCUMENT_REVIEW_CHANGE_STATUS_DENIED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;MESSAGE_BOX_SEND_MESSAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_STATUS_PARTIALLY_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;FIELD_OFFICE_DISPLAY_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;FIELD_OFFICE_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;NPI_CROSSWALK_TABLE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_STATUS_NEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_SEARCH_ASSIGNED_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;DATA_CHANGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_SCREENING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;CHAT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_NOTES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_OWNERSHIP&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;GENERAL_FTI&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;BUILDER_DISPLAY_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_SCREENING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_DOCUMENT_REVIEW_CHANGE_STATUS_NEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;BUILDER_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;APPEAL_PENDING_REVIEW_APPROVE_DENY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;DASHBOARD_DISPLAY_CHARTS_OF_ALL_USERS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_CHANGE_ASSIGNEE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ELIGIBILITY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_DOCUMENT_REVIEW_CHANGE_STATUS_NEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_ASSIGNEE_TO_ME&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_STATUS_SYNC_FAILED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_STATUS_PENDING_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;RAI_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;CLAIMS_DETAILS_DOCUMENT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_PENDING_REVIEW_CREATE_SITE_VISIT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;READY_FOR_SCREENING_UNDER_SCREENING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_ADD_FILE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_SEARCH_ALL_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_APPROVALS_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_PENDING_SYNCH_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_CHANGE_STATUS_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PAYMENTS_RA_DOCUMENT_PRINT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_ASSIGNEE_TO_ANY_USER&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;LICENSURE_DISPLAY_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_READY_FOR_SCREENING_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;P1099_DETAILS_DOCUMENT_PRINT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;DUPLICITY_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_FILES_AND_DOCUMENTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ADDENDUM&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;DASHBOARD_DISPLAY_CHARTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;REPORTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_FUTURE_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_BUILDING_SITE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;RTR_DISPLAY_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_FILES_AND_DOCUMENTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_SEARCH_ALL_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_STATUS_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_RULE_EDITOR_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_AUTOASSIGN_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS_TO_REQUESTED_ADDITIONAL_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_STATUS_PENDING_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_MONITORING_VIEW_DOWNLOAD&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_TIMELINE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_PENDING_REVIEW_CREATE_SITE_VISIT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_PENDING_REVIEW_APPROVE_DENY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_FILES_AND_DOCUMENTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_CHANGE_ASSIGNEE_TO_ANY_USER&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_ENABLE_RETROACTIVATE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_USERDEACTIVATION_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_NEW_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;DASHBOARD_DISPLAY_SITE_VISIT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_SEARCH&quot;: {&#xd;
+          &quot;read&quot;: false,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;DASHBOARD_DISPLAY_ALL_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_STATUS_UNDER_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;REPORTS_DISPLAY_LETTER_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_REVALIDATION_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_APPLICATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_EDIT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPLICATION_SIGN&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;DASHBOARD&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS_TO_REQUESTED_ADDITIONAL_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_STATUS_DENIED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_DOCUMENT_REVIEW_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_PAYMENTSANDFEES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPLICATION_PAYMENT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_SCREENING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_INDICATORS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PROVIDER_CLEARING_HOUSE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;APPEAL_DOCUMENT_REVIEW_CHANGE_STATUS_NEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_SITE_VISITS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS_TO_CLEARING_HOUSE_CHECK_COMPLETED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;APPEAL_SCREENING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_EXTERNALIZATION_AUDIT_EVENT_NAMES_TAGS_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PROVIDER_DISPLAY_CLAIMS_SUMMARY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_AVAILABILITY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;APPEAL_DOCUMENT_REVIEW_CHANGE_STATUS_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_NEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_SYNCH_FAILED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_REVIEW_APPROVE_DENY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_DOCUMENT_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_PENDING_REVIEW_APPROVE_DENY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_FILES_AND_DOCUMENTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_PENDING_CVO_COMMITTEE_REVIEW_APPROVE_DENIED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_ADD_REQUEST&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_STATUS_NEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_SEARCH&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_INDICATORS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;VOTING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_FILES_AND_DOCUMENTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_MESSAGES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_SECURITYPOLICY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;P1099_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_ENROLLMENT_TYPE_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;APPLICATION_SUBMIT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_SECONDARY_SERVICE_LOCATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_ASSIGNEE_TO_ANY_USER&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_STATUS_DENIED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_APPLICATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_AUTOASSIGN&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_READY_FOR_SCREENING_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_SEARCH&quot;: {&#xd;
+          &quot;read&quot;: false,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PAYMENTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_DOCUMENT_REVIEW_REQUESTED_ADDITIONAL_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_PENDING_CVO_COMMITTEE_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;MESSAGE_BOX_ARCHIVE_MESSAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_AFFILIATION_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_REPORTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_EXTERNALIZATION_TAXONOMY_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_DOCUMENT_REVIEW_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUDIT_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_DENIED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_PENDING_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_PENDING_AGENCY_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_READY_FOR_SCREENING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_STATUS_PENDING_HEARING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_STATUS_CANCELED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_STATUS_PENDING_APPROVAL&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_ASSIGNEE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PAYMENTS_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_REQUEST&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_ROLES_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_SEARCH_ASSIGNED_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_RULES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_VIEW_AND_EDIT_INDICATOR&quot;: {&#xd;
+          &quot;read&quot;: false,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_DISPLAY_PAYMENTS_SUMMARY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_SHOW_ASSIGNED_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_DOCUMENT_REVIEW_DENIED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_DOCUMENT_REVIEW_DOCUMENT_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;CSDN&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_STATUS_PENDING_SYNCH_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_ASSIGNEE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_STATUS_UNDER_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_CHANGE_STATUS_UNDER_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_EXTERNALIZATION_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;EDI&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_SECURITYPOLICY_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_NEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_AUTOARCHIVE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_MESSAGES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_CHANGE_STATUS_NEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_STATUS_PENDING_APPROVAL&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_ENABLE_SUSPEND&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_AFFILIATIONS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_ASSIGNEE_TO_ANY_USER&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;GENERAL&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_PENDING_W9_PROCESSING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_STATUS_SYNCH_FAILED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_NOTES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUDIT_SEARCH&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_ENABLE_TERMINATE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_DOCUMENT_REVIEW_NEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;DASHBOARD_DISPLAY_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PROVIDER_SECONDARY_SERVICE_LOCATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;GENERAL_PII&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_DOCUMENT_REVIEW_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;MCO&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_STATUS_PENDING_SYNCH_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PAYMENTS_RA_DOCUMENT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_SCREENING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;DASHBOARD_DISPLAY_ONLY_REQUEST_ASSIGNED_TO_ME&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_UNDER_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_SCREENING_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ALTERNATE_IDENTIFIER&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_USERS_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_SITEVISIT_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_CHANGE_STATUS_CANCELED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_DISPLAY_SUMMARY_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_STATUS_PENDING_SYNC_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;IS_SCREENING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;CLAIMS_MESSAGES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_DISPLAY_COC_SUMMARY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_SCREENING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_APPLICATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_MAILING_ADDRESS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_SPECIALITY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_CHANGE_ASSIGNEE_TO_ME&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;DASHBOARD_DISPLAY_AFFILIATIONS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_PENDING_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_USERPROFILE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS_TO_DENIED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_NOTIFICATION_ENGINE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_DOCUMENT_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PAYERS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_APPLICATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_NOTES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_USERS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_EXTERNALIZATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_STATUS_UNDER_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;MESSAGE_BOX_SEND_ATTACHMENT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_ASSIGNEE_TO_ME&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_DOCUMENT_REVIEW_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;CHAT_SEND_FILES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_PENDING_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_DOCUMENT_REVIEW_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_SITE_VISITS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_PENDING_REVIEW_VERIFY_FINGERPRINT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_TEMPORARY_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_PENDING_SYNC_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_MESSAGES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_PENDING_PROVIDER_PAYMENT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_NOTES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_READY_FOR_SCREENING_UNDER_SCREENING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_CHANGE_STATUS_PARTIALLY_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_DOCUMENT_REVIEW_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;REPORTS_DISPLAY_AD_HOC_REPORTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;RAI_DISPLAY_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_DOCUMENT_REVIEW_CHANGE_ENROLLMENT_TYPE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_DATACHANGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_CANCELED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_AUTOARCHIVE_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;CLAIMS_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_AUTH_PROFILE_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;HELP_CENTER&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;CLAIMS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_DOCUMENT_REVIEW_CHANGE_STATUS_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_HISTORY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_NOTES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_DOCUMENT_REVIEW_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_ENABLE_REACTIVATE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_NOTES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS_TO_CLEARING_HOUSE_CHECK_COMPLETED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PAYMENTS_MESSAGES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;P1099_DETAILS_DOCUMENT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_CUSTOM_SECTION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PROVIDER_EDIT_AFFILIATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_UNDER_CLEARING_HOUSE_CHECK_CHANGE_STATUS_TO_DENIED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_READY_FOR_SCREENING_DOCUMENT_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_DOCUMENT_REVIEW_CHANGE_STATUS_DENIED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_SEARCH_ALL_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_EXTERNALIZATION_ERROR_MSG_DROPDOWN_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_ASSIGNEE_TO_ME&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_STATUS_PENDING_APPROVAL&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_STATUS_NEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;DASHBOARD_DISPLAY_CHARTS_ONLY_REQUESTS_ASSIGNED_TO_ME&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_BILLING_ADDRESS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;RTR_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_APPROVALS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_PAYMENTSANDFEES_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;DASHBOARD_DISPLAY_APPEALS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CLEARING_HOUSE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;READY_FOR_SCREENING_DOCUMENT_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_EXTERNALIZATION_BROADCAST_MSGS_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_AUTH_PROFILE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_REVALIDATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_SEARCH_ALL_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;REPORTS_DISPLAY_AD_HOC_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;GENERAL_PHI&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_HEARING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;P1099&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;NPI_CROSSWALK&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;DUPLICITY_DISPLAY_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;REPORTS_DISPLAY_CANNED_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_DUPLICITY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUDIT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_DOCUMENT_REVIEW_CHANGE_STATUS_REQUESTED_ADDITIONAL_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_STATUS_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_ENROLLEMENT_TYPE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;TRADING_PARTNER_AGENT_ID&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_ADD_I_COC&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_EXTERNALIZATION_APPLICATION_PENDING_DAYS_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_DOCUMENT_REVIEW_CHANGE_STATUS_DENIED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AGREEMENT_SIGN&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;LICENSURE_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_AFFILIATIONS_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_USERPROFILE_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_REPORTS_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_ADD_REQUEST&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;IS_ULTRA_SENSITIVITY&quot;: {&#xd;
+          &quot;read&quot;: false,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_PENDING_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_ASSIGNEE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_PAYMENT_RESTRICTIONS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_ROLES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_FILES_AND_DOCUMENTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_PENDING_CMS_RESPONSE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_SEARCH_ASSIGNED_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_EDIT_AFFILIATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_PENDING_REVIEW&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;VOTING_DISPLAY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_SITEVISIT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;DASHBOARD_DISPLAY_ENROLLMENT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_PENDING_REVIEW_VERIFY_FINGERPRINT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_SCHEDULE_SITE_VISIT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_CUSTOM_SECTION_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PROVIDER_MONITORING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PROVIDER_ENABLE_INVESTIGATE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_NOTIFICATION_ENGINE_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_PENDING_APPROVAL&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_USERDEACTIVATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_STATUS_CANCELED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_MESSAGES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_EXTERNALIZATION_HOLIDAYS_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;MESSAGE_BOX&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_ASSIGNEE_TO_ANY_USER&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_ASSIGNEE_TO_ME&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_RESCHEDULE_REQUEST&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_ASSIGNEE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PROVIDER_ENROLLMENT_SPAN&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PROVIDER_DEATH_DATE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_TERMINATED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_CHANGE_STATUS_PENDING_APPROVAL&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;APPEAL_CHANGE_STATUS_DENIED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_STATUS_SCHEDULE_SITE_VISIT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PROVIDER_AGREEMENT_SIGN&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_MESSAGES&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;COC_CHANGE_STATUS_CANCELED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_CHANGE_STATUS_PENDING_PROVIDER_INFORMATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_DOCUMENT_REVIEW_CHANGE_STATUS_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;PROVIDER_REVALIDATION_SPAN&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;COC_CLEARINGHOUSE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;CLAIMS_DETAILS_DOCUMENT_PRINT&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_APPLICATION&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SYSTEM_PROPERTIES_DATACHANGE_DETAILS_PAGE&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;AUTHORIZATION_CHANGE_STATUS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;ENROLLMENT_READY_FOR_SCREENING&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PROVIDER_DISPLAY_APPEALS_SUMMARY&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_SEARCH_ASSIGNED_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;APPEAL_SEARCH_ASSIGNED_REQUESTS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;MEMBERS&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: true,&#xd;
+          &quot;delete&quot;: true&#xd;
+        },&#xd;
+        &quot;SITE_VISIT_CHANGE_STATUS_APPROVED&quot;: {&#xd;
+          &quot;read&quot;: true,&#xd;
+          &quot;readUpdate&quot;: true,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        },&#xd;
+        &quot;PROVIDER_SET_INDICATOR&quot;: {&#xd;
+          &quot;read&quot;: false,&#xd;
+          &quot;readUpdate&quot;: false,&#xd;
+          &quot;create&quot;: false,&#xd;
+          &quot;delete&quot;: false&#xd;
+        }&#xd;
+      },&#xd;
+      &quot;sections&quot;: {},&#xd;
+      &quot;portalType&quot;: &quot;IU&quot;,&#xd;
+      &quot;effectiveStartDate&quot;: &quot;${__time(yyyy-MM-dd,myDate)}&quot;,&#xd;
+      &quot;effectiveEndDate&quot;: null,&#xd;
+      &quot;isDefault&quot;: true&#xd;
+    }&#xd;
+  ],&#xd;
+  &quot;company&quot;: &quot;&quot;,&#xd;
+  &quot;jobTitle&quot;: &quot;&quot;,&#xd;
+  &quot;department&quot;: &quot;&quot;,&#xd;
+  &quot;location&quot;: &quot;&quot;,&#xd;
+  &quot;mobile&quot;: &quot;&quot;,&#xd;
+  &quot;fax&quot;: &quot;&quot;,&#xd;
+  &quot;displayName&quot;: &quot;&quot;,&#xd;
+  &quot;timeZone&quot;: &quot;&quot;,&#xd;
+  &quot;languages&quot;: [],&#xd;
+  &quot;phone&quot;: &quot;&quot;,&#xd;
+  &quot;extension&quot;: &quot;&quot;&#xd;
+}</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+          <stringProp name="HTTPSampler.domain">flpt.hhstechgroup.com</stringProp>
+          <stringProp name="HTTPSampler.port"></stringProp>
+          <stringProp name="HTTPSampler.protocol">https</stringProp>
+          <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+          <stringProp name="HTTPSampler.path">/api/providermgmt/users/iu</stringProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+          <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+          <stringProp name="HTTPSampler.implementation">HttpClient4</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+          <stringProp name="HTTPSampler.response_timeout"></stringProp>
+          <stringProp name="TestPlan.comments">Created from cURL on 2025-08-19T17:34:17.382</stringProp>
+        </HTTPSamplerProxy>
+        <hashTree>
+          <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP HeaderManager" enabled="true">
+            <collectionProp name="HeaderManager.headers">
+              <elementProp name="Accept" elementType="Header">
+                <stringProp name="Header.name">Accept</stringProp>
+                <stringProp name="Header.value">application/json, text/plain, */*</stringProp>
+              </elementProp>
+              <elementProp name="Accept-Language" elementType="Header">
+                <stringProp name="Header.name">Accept-Language</stringProp>
+                <stringProp name="Header.value">en-US,en;q=0.9</stringProp>
+              </elementProp>
+              <elementProp name="Content-Type" elementType="Header">
+                <stringProp name="Header.name">Content-Type</stringProp>
+                <stringProp name="Header.value">application/json</stringProp>
+              </elementProp>
+              <elementProp name="Origin" elementType="Header">
+                <stringProp name="Header.name">Origin</stringProp>
+                <stringProp name="Header.value">https://flpt.hhstechgroup.com</stringProp>
+              </elementProp>
+              <elementProp name="Referer" elementType="Header">
+                <stringProp name="Header.name">Referer</stringProp>
+                <stringProp name="Header.value">https://flpt.hhstechgroup.com/system/users</stringProp>
+              </elementProp>
+              <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                <stringProp name="Header.value">empty</stringProp>
+              </elementProp>
+              <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                <stringProp name="Header.value">cors</stringProp>
+              </elementProp>
+              <elementProp name="Sec-Fetch-Site" elementType="Header">
+                <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                <stringProp name="Header.value">same-origin</stringProp>
+              </elementProp>
+              <elementProp name="User-Agent" elementType="Header">
+                <stringProp name="Header.name">User-Agent</stringProp>
+                <stringProp name="Header.value">Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36 Edg/139.0.0.0</stringProp>
+              </elementProp>
+              <elementProp name="X-Frame-Options" elementType="Header">
+                <stringProp name="Header.name">X-Frame-Options</stringProp>
+                <stringProp name="Header.value">SAMEORIGIN</stringProp>
+              </elementProp>
+              <elementProp name="sec-ch-ua" elementType="Header">
+                <stringProp name="Header.name">sec-ch-ua</stringProp>
+                <stringProp name="Header.value">&quot;Not;A=Brand&quot;;v=&quot;99&quot;, &quot;Microsoft Edge&quot;;v=&quot;139&quot;, &quot;Chromium&quot;;v=&quot;139&quot;</stringProp>
+              </elementProp>
+              <elementProp name="sec-ch-ua-mobile" elementType="Header">
+                <stringProp name="Header.name">sec-ch-ua-mobile</stringProp>
+                <stringProp name="Header.value">?0</stringProp>
+              </elementProp>
+              <elementProp name="sec-ch-ua-platform" elementType="Header">
+                <stringProp name="Header.name">sec-ch-ua-platform</stringProp>
+                <stringProp name="Header.value">&quot;Windows&quot;</stringProp>
+              </elementProp>
+            </collectionProp>
+            <stringProp name="TestPlan.comments">Created from cURL on 2025-08-19T17:34:17.382</stringProp>
+          </HeaderManager>
+          <hashTree/>
+          <CounterConfig guiclass="CounterConfigGui" testclass="CounterConfig" testname="Counter" enabled="true">
+            <stringProp name="CounterConfig.start">1</stringProp>
+            <stringProp name="CounterConfig.end">50</stringProp>
+            <stringProp name="CounterConfig.incr">1</stringProp>
+            <stringProp name="CounterConfig.name">internalUser</stringProp>
+            <stringProp name="CounterConfig.format"></stringProp>
+            <boolProp name="CounterConfig.per_user">false</boolProp>
+          </CounterConfig>
+          <hashTree/>
+        </hashTree>
+      </hashTree>
+      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree" enabled="true">
+        <boolProp name="ResultCollector.error_logging">false</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>true</dataType>
+            <encoding>false</encoding>
+            <assertions>true</assertions>
+            <subresults>true</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>false</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>false</responseHeaders>
+            <requestHeaders>false</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <url>true</url>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename"></stringProp>
+      </ResultCollector>
+      <hashTree/>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Thread Group" enabled="false">
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <stringProp name="LoopController.loops">1</stringProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">1</stringProp>
+        <stringProp name="ThreadGroup.ramp_time">1</stringProp>
+        <boolProp name="ThreadGroup.scheduler">false</boolProp>
+        <stringProp name="ThreadGroup.duration"></stringProp>
+        <stringProp name="ThreadGroup.delay"></stringProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+      </ThreadGroup>
+      <hashTree>
+        <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP CookieManager" enabled="false">
+          <collectionProp name="CookieManager.cookies">
+            <elementProp name="auth_token" elementType="Cookie" testname="auth_token">
+              <stringProp name="Cookie.value">eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJpbnRlcm5hbC51c2VyLmR5cCtjZEBnbWFpbC5jb20iLCJhdXRoIjoiSVUiLCJwYXllcnMiOiJtZWRpY2FpZCIsImp0aSI6IjQ1YTM3ZjI2LTA4ZjMtNDEwZC1iMGRlLWRhYjg2YzUyOWYzMiIsImV4cCI6MTc1NTcxMTA4MX0.NzYEL3h-CFHC-rNytuCcuv48A-mo0NIlcX6DtWS3MtzblRMJKZ_yBVigRmChunBzOu9QG0Oxs7G7uM-uRKe3cA</stringProp>
+              <stringProp name="Cookie.domain">flpt.hhstechgroup.com</stringProp>
+              <stringProp name="Cookie.path">/api/providermgmt/users/iu</stringProp>
+              <boolProp name="Cookie.secure">false</boolProp>
+              <longProp name="Cookie.expires">0</longProp>
+              <boolProp name="Cookie.path_specified">true</boolProp>
+              <boolProp name="Cookie.domain_specified">true</boolProp>
+            </elementProp>
+            <elementProp name="IsPem" elementType="Cookie" testname="IsPem">
+              <stringProp name="Cookie.value">false</stringProp>
+              <stringProp name="Cookie.domain">flpt.hhstechgroup.com</stringProp>
+              <stringProp name="Cookie.path">/api/providermgmt/users/iu</stringProp>
+              <boolProp name="Cookie.secure">false</boolProp>
+              <longProp name="Cookie.expires">0</longProp>
+              <boolProp name="Cookie.path_specified">true</boolProp>
+              <boolProp name="Cookie.domain_specified">true</boolProp>
+            </elementProp>
+          </collectionProp>
+          <stringProp name="TestPlan.comments">Created from cURL on 2025-08-19T17:34:17.382</stringProp>
+          <boolProp name="CookieManager.clearEachIteration">false</boolProp>
+          <boolProp name="CookieManager.controlledByThreadGroup">false</boolProp>
+        </CookieManager>
+        <hashTree/>
+      </hashTree>
+    </hashTree>
+  </hashTree>
+</jmeterTestPlan>

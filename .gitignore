@@ -1,0 +1,8 @@
+*.csv
+*.txt
+*.ods
+*.jtl
+*.zip
+*.png
+.DS_Store
+.~lock*
